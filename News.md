@@ -2,6 +2,7 @@
 *   **New features**:
     *   Tumor vs Normals visalization in the cancer study(only studies mapped to normal dataset)
     *   Tumor vs Normals visalization in cross-cancer study view
+
 # Dec 23, 2015
 *   **New features**:
     *   Visualization of RNA-seq expression levels across TCGA studies (cross-cancer queries)<br/>
