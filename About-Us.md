@@ -1,4 +1,4 @@
-The cBioPortal for Cancer Genomics was originally developed at [Memorial Sloan-Kettering Cancer Center](http://www.mskcc.org/) (MSK). The [public cBioPortal site](http://cbioportal.org) is hosted by the [Center for Molecular Oncology](http://www.mskcc.org/research/molecular-oncology) at MSK. The cBioPortal software is now available under an open source license via [GitHub](https://github.com/cBioPortal/cbioportal/). The software is now developed and maintained by a multi-institutional team, consisting of MSK, the Dana Farber Cancer Institute, Princess Margaret Cancer Centre in Toronto, Children's Hospital of Philadelphia, The Hyve in the Netherlands, and Bilkent University in Ankara, Turkey.
+The PedcBioPortal for Cancer Genomics is an instance of the [cBioPortal](http://cbioportal.org), originally developed at [Memorial Sloan-Kettering Cancer Center](http://www.mskcc.org/) (MSK), with an emphasis on pediatric cancers. The cBioPortal software is now available under an open source license via [GitHub](https://github.com/cBioPortal/cbioportal/). The software is now developed and maintained by a multi-institutional team, consisting of MSK, the Dana Farber Cancer Institute, Princess Margaret Cancer Centre in Toronto, Children's Hospital of Philadelphia, The Hyve in the Netherlands, and Bilkent University in Ankara, Turkey.
 
 ## MSK
 * Jianjiong Gao
@@ -28,7 +28,17 @@ The cBioPortal for Cancer Genomics was originally developed at [Memorial Sloan-K
 
 ## Children's Hospital of Philadelphia
 * Pichai Raman
+* Karthik Kalletla
+* Adam Resnick
 * John Maris
+* Alex Felmeister
+* Anna Lu
+* Kaitlyn Money
+* Bo Zhang
+* Jena Lilly
+* Tyler Rivera
+* Yuankun Zhu
+
 
 ## The Hyve
 * Pieter Lukasse
@@ -63,3 +73,7 @@ The cBioPortal for Cancer Genomics was originally developed at [Memorial Sloan-K
 * American Association for Cancer Research (AACR) through Project GENIE
 * Adenoid Cystic Carcinoma Research Foundation
 * Marie-Jos&eacute;e and Henry R. Kravis Center for Molecular Oncology at MSK
+* St. Baldricks Foundation
+* Global Aliance for Genomics and Health
+* Treehouse Childhood Cancer Project
+* Children’s Brain Tumor Tissue Consortium
