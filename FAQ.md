@@ -8,7 +8,7 @@ The cBioPortal for Cancer Genomics is an open-access, open-source resource for i
 
 ### How do I get started?
 
-Check out our [two mini-tutorials](http://www.cbioportal.org/tutorial.jsp) to get started.
+Check out our [tutorial paper](http://www.ncbi.nlm.nih.gov/pubmed/23550210) to get started.
 
 ### What data types are in the portal?
 
@@ -107,7 +107,7 @@ These levels are derived from the copy-number analysis algorithms GISTIC or RAE,
 
 ### What are the sources of biological network data?
 
-The sources of biological network data are listed [here](http://www.cbioportal.org/networks.jsp).
+The biological network data were retrieved from [Pathway Commons](http://www.pathwaycommons.org/).
 
 ### How does cBioPortal handle duplicate samples or sample IDs across different studies?
 
