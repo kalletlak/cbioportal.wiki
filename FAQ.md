@@ -12,11 +12,11 @@ Check out our [tutorial paper](http://www.ncbi.nlm.nih.gov/pubmed/23550210) to g
 
 ### What data types are in the portal?
 
-The portal currently stores DNA copy-number data (putative, discrete values per gene, e.g. "deeply deleted" or "amplified", as well as log2 levels), mRNA and microRNA expression data, non-synonymous mutations, protein-level and phosphoprotein level (RPPA) data, DNA methylation data, and limited de-identified clinical data. For a complete breakdown of available data types per cancer study go to the [Data Sets Page](http://www.cbioportal.org/data_sets.jsp).
+The portal currently stores DNA copy-number data (putative, discrete values per gene, e.g. "deeply deleted" or "amplified", as well as log2 levels), mRNA and microRNA expression data, non-synonymous mutations, protein-level and phosphoprotein level (RPPA) data, DNA methylation data, and limited de-identified clinical data. For a complete breakdown of available data types per cancer study go to the [Data Sets Page](http://cbioportalplus.org/data_sets.jsp).
 
 ### How do I get updates on new portal developments and new data sets?
 
-Please subscribe to our low-traffic [news mailing list](http://groups.google.com/group/cbioportal-news) or follow us on [Twitter](https://twitter.com/cbioportal).
+Please subscribe to our low-traffic [news mailing list](https://groups.google.com/forum/#!forum/cbttc-cbioportal-news) or follow us on [Twitter](https://twitter.com/cbioportal).
 
 ### Does the portal work on all browsers and operating systems?
 
@@ -63,7 +63,7 @@ We store mutation data for published cancer studies. We do not, however store mu
 
 ### Does the portal contain cancer study X?
 
-Check out the [Data Sets Page](http://www.cbioportal.org/data_sets.jsp) for the complete set of cancer studies currently stored in the portal. If you do not see your specific cancer study of interest, please contact us directly, and we will let you know if it's in the queue.
+Check out the [Data Sets Page](http://cbioportalplus.org/data_sets.jsp) for the complete set of cancer studies currently stored in the portal. If you do not see your specific cancer study of interest, please contact us directly, and we will let you know if it's in the queue.
 
 ### What kind of clinical data is stored in the portal?
 
@@ -127,9 +127,9 @@ The order of genes in the OncoPrint is determined by the order entered into the 
 
 ### Can I visualize my own data within an OncoPrint?
 
-Yes, check out the OncoPrinter tool on our [tools page](http://www.cbioportal.org/tools.jsp).
+Yes, check out the OncoPrinter tool on our [tools page](http://cbioportalplus.org/tools.jsp).
 
 ## What if I have other questions or comments?
 
-Please contact us at [cbioportal@googlegroups.com](mailto:cbioportal@googlegroups.com). Previous discussions about cBioPortal are available on the [user discussion mailing list](http://groups.google.com/group/cbioportal).
+Please contact us at [cbttc.cbio@gmail.com](mailto:cbttc.cbio@gmail.com). Previous discussions about cBioPortal are available on the [user discussion mailing list](https://groups.google.com/group/cbioportalplus).
 
