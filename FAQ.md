@@ -16,7 +16,7 @@ The portal currently stores DNA copy-number data (putative, discrete values per 
 
 ### How do I get updates on new portal developments and new data sets?
 
-Please subscribe to our low-traffic [news mailing list](https://groups.google.com/d/forum/pediatric-cbioportal-news) or follow us on [Twitter](https://twitter.com/cbioportal).
+Please subscribe to our low-traffic [news mailing list](https://groups.google.com/d/forum/pediatric-cbioportal-news) or follow us on [Twitter](https://twitter.com/pedcbioportal).
 
 ### Does the portal work on all browsers and operating systems?
 
