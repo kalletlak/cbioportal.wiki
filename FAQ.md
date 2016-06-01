@@ -16,7 +16,7 @@ The portal currently stores DNA copy-number data (putative, discrete values per 
 
 ### How do I get updates on new portal developments and new data sets?
 
-Please subscribe to our low-traffic [news mailing list](https://groups.google.com/forum/#!forum/cbttc-cbioportal-news) or follow us on [Twitter](https://twitter.com/cbioportal).
+Please subscribe to our low-traffic [news mailing list](https://groups.google.com/d/forum/pediatric-cbioportal-news) or follow us on [Twitter](https://twitter.com/cbioportal).
 
 ### Does the portal work on all browsers and operating systems?
 
@@ -131,5 +131,5 @@ Yes, check out the OncoPrinter tool on our [tools page](http://cbioportalplus.or
 
 ## What if I have other questions or comments?
 
-Please contact us at [cbttc.cbio@gmail.com](mailto:cbttc.cbio@gmail.com). Previous discussions about cBioPortal are available on the [user discussion mailing list](https://groups.google.com/group/cbioportalplus).
+Please contact us at [pedcbioportal@gmail.com](mailto:pedcbioportal@gmail.com). Previous discussions about cBioPortal are available on the [user discussion mailing list](https://groups.google.com/d/forum/pediatric-cbioportal).
 
