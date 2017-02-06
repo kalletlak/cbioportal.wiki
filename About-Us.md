@@ -76,3 +76,16 @@ The PedcBioPortal for Cancer Genomics is an instance of the [cBioPortal](http://
 * St. Baldricks Foundation
 * Global Aliance for Genomics and Health
 * Treehouse Childhood Cancer Project
+
+## Data/Support for PedcBioPortal
+<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/chop.png" width="150" height="50" hspace="20">
+<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/su2c_logo.png" width="150" height="50" hspace="20" >
+<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/mskcc_logo.jpg" width="150" height="50" hspace="20" >
+<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/df_logo.gif" width="150" height="50" hspace="20" >
+<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/pmcp_logo.png" width="120" height="50" hspace="20" >
+<br/>
+<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/sbf_logo.jpg" width="150" height="50" hspace="20" >
+<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/treehouse.jpg" width="150" height="50" hspace="20" >
+<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/ucsc.png" width="150" height="50" hspace="20" >
+<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/g4gh.jpg" width="150" height="50" hspace="20" >
+<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/dkfz.png" width="150" height="80" hspace="20" >
