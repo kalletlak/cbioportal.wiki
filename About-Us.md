@@ -78,14 +78,14 @@ The PedcBioPortal for Cancer Genomics is an instance of the [cBioPortal](http://
 * Treehouse Childhood Cancer Project
 
 ## Data/Support for PedcBioPortal
-<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/chop.png?raw=true" width="150" height="50" hspace="15">
-<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/su2c_logo.png?raw=true" width="150" height="50" hspace="15">
-<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/mskcc_logo.jpg?raw=true" width="150" height="50" hspace="15">
-<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/df_logo.gif?raw=true" width="150" height="50" hspace="15">
-<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/pmcp_logo.png?raw=true" width="120" height="50">
+<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/chop.png?raw=true" width="140" height="50" hspace="15">
+<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/su2c_logo.png?raw=true" width="140" height="50" hspace="15">
+<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/mskcc_logo.jpg?raw=true" width="140" height="50" hspace="15">
+<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/df_logo.gif?raw=true" width="140" height="50" hspace="15">
+<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/pmcp_logo.png?raw=true" width="140" height="50">
 <br/>
-<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/sbf_logo.jpg?raw=true" width="150" height="50" hspace="15" >
-<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/treehouse.jpg?raw=true" width="150" height="50" hspace="15" >
-<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/ucsc.png?raw=true" width="150" height="50" hspace="15" >
-<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/g4gh.jpg?raw=true" width="150" height="50" hspace="15" >
-<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/dkfz.png?raw=true" width="150" height="80">
+<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/sbf_logo.jpg?raw=true" width="140" height="50" hspace="15">
+<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/treehouse.jpg?raw=true" width="140" height="50" hspace="15">
+<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/ucsc.png?raw=true" width="140" height="50" hspace="15">
+<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/g4gh.jpg?raw=true" width="140" height="50" hspace="15">
+<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/dkfz.png?raw=true" width="140" height="80">
