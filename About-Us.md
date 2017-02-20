@@ -88,4 +88,4 @@ The PedcBioPortal for Cancer Genomics is an instance of the [cBioPortal](http://
 <img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/treehouse.jpg?raw=true" width="140" height="50" hspace="15">
 <img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/ucsc.png?raw=true" width="140" height="50" hspace="15">
 <img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/g4gh.jpg?raw=true" width="140" height="50" hspace="15">
-<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/ 	dktk_allgemein_klein.jpeg?raw=true" width="140" height="80">
+<img src="https://github.com/kalletlak/cbioportal/blob/rc-cbttc/portal/src/main/webapp/images/dktk_allgemein_klein.jpeg?raw=true" width="140" height="80">
